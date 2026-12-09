@@ -1,8 +1,8 @@
 # Gonzalo Arana
 
-Backend and systems engineer in Buenos Aires, Argentina. 25 years
-building and running services: Node.js and TypeScript on AWS, C/C++ on
-Linux.
+Backend and systems engineer. 25 years building and running services:
+Node.js and TypeScript on AWS, C/C++ on Linux.
+
 
 ## Open source
 
